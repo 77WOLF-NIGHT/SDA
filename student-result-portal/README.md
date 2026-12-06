@@ -126,13 +126,4 @@ The scale is centralized in `GradeCalculator` and can be changed there. GPA is c
 - The dependency-free logic smoke test passed six checks: total marks, A grade, F grade, weighted GPA, correct password verification and rejection of an incorrect password.
 - A full JDBC/SQLite runtime test was **not executable in the build environment** because Maven is not installed and outbound network access is unavailable to download the SQLite JDBC driver. Run `mvn clean package` on a machine with Maven and internet access to complete the database-backed runtime check.
 
-## Important notes before submission
 
-- Change the demonstration passwords and add the actual group members' names/IDs in the report before submitting.
-- The provided sample dataset is for demonstration; replace it with your group's approved test data.
-- Record your own screen demonstration (maximum 3 minutes), push the project to your group's GitHub repository, and add the accessible GitHub and video URLs to the report. Those external accounts/links cannot be created on your behalf here.
-- Understand the code and workflow for the viva, as required by the assignment handout.
-
-
-## Button visibility update
-All application action buttons now use a consistent dark-teal background with white bold text, plus hover/pressed/disabled states. The styling is explicitly applied with Swing BasicButtonUI to keep button text readable across Windows and Linux look-and-feel themes. No application workflows, database schema, business rules, or layout were intentionally changed.
